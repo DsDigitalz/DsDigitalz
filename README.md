@@ -1,41 +1,30 @@
 # 👋 Hi, I'm Daniel Sanu
 
-### Software Engineer • Frontend & Full-Stack Developer • Product Builder
+### Software Engineer | Frontend & Full-Stack Developer | UI/UX Designer
 
-I'm a **Software Engineer based in Lagos, Nigeria**, passionate about building modern, responsive, and user-friendly digital products.
+I'm a **Software Engineer based in Lagos, Nigeria**, focused on building modern, responsive, and user-friendly digital products — from **AI-powered SaaS platforms and full-stack marketplaces to mobile product experiences and design systems**.
 
-I enjoy turning ideas into real-world applications — from **frontend interfaces and interactive dashboards to full-stack applications and AI-powered products**.
+My strongest focus is **frontend engineering** with **React, Next.js, TypeScript, and Tailwind CSS**, complemented by full-stack development experience with **Node.js, Express, MongoDB, and Supabase**. I also design end-to-end product experiences in **Figma**, bridging the gap between thoughtful design and production-ready code.
 
-My strongest area is modern frontend development, where I work with **React, TypeScript, Next.js, and Tailwind CSS**, while continuously expanding my skills across backend development, databases, APIs, and cloud technologies.
+Currently, I'm a **Frontend Instructor at Sound Foundation EdTech Academy**, with previous internship experience at **HNG Tech** and **Teyzix**.
 
-I'm always learning, building, and looking for opportunities to collaborate with people who are passionate about creating meaningful digital experiences.
+I'm passionate about solving real-world problems through technology, continuously improving my engineering skills, and building products that people enjoy using.
 
-```javascript
-const daniel = {
-  role: "Software Engineer",
-  location: "Lagos, Nigeria",
-  focus: ["Frontend Development", "Full-Stack Applications", "Product Development"],
-  currentlyLearning: ["Advanced TypeScript", "Backend Development", "AI Engineering"],
-  openTo: ["Full-Time Roles", "Freelance Projects", "Collaborations", "Remote Opportunities"]
-};
-```
-
----
 
 ## 🧑‍💻 About Me
 
-* 🚀 I build **modern web and full-stack applications**
-* ⚛️ I specialize in **React and modern frontend development**
-* 🔷 I use **TypeScript** to build reliable and maintainable applications
-* 🎨 I care about **clean UI, good UX, and attention to detail**
-* 🔌 I enjoy working with **APIs, databases, authentication, and integrations**
-* 🤖 I'm exploring the intersection of **AI and software development**
-* 📚 I'm constantly learning new technologies and improving my engineering skills
-* 🤝 I'm open to collaborating on meaningful products and interesting ideas
+* ⚛️ Frontend-focused engineer building modern applications with **React, Next.js, TypeScript, and Tailwind CSS**
+* 🔌 Build full-stack applications with **Node.js, Express, MongoDB, and Supabase**
+* 🎨 Design digital products and user experiences in **Figma**, from wireframes to production-ready design systems
+* 🤖 Build practical **AI-powered products** that solve real business and customer problems
+* 🏢 Experienced in building applications involving **authentication, APIs, databases, dashboards, and third-party integrations**
+* 👨‍🏫 Currently teaching **frontend development** and helping aspiring developers build practical skills
+* 🚀 Interested in building and contributing to products that combine **great design, thoughtful engineering, and real-world impact**
+* 🤝 Open to **remote opportunities, freelance projects, collaborations, and onsite roles in Lagos**
 
 ---
 
-# 🛠️ My Tech Stack
+# 🛠️ Tech Stack
 
 ### 💻 Languages
 
@@ -51,6 +40,7 @@ const daniel = {
 <p>
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
 <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
+<img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white" />
 <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
 <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
 </p>
@@ -60,9 +50,8 @@ const daniel = {
 <p>
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
 <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
 <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-<img src="https://img.shields.io/badge/Convex-EE342F?style=for-the-badge&logoColor=white" />
 </p>
 
 ### 🎨 Design & Tools
@@ -73,167 +62,178 @@ const daniel = {
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
+<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white" />
 </p>
 
 ---
 
 # 🚀 Featured Projects
 
-Here are some of the products and applications I've built or worked on.
-
-## 🤖 Helply AI
-
-An AI-powered customer support and lead capture platform designed to help businesses automate conversations, answer FAQs, and capture potential customers.
-
-The platform is designed around business-specific knowledge, allowing businesses to provide information about their **services, pricing, policies, and frequently asked questions**.
-
-**Highlights:**
-
-* 🤖 AI-powered customer conversations
-* 🎯 Smart lead capture
-* 📚 Business-specific knowledge
-* 📊 Conversation and lead analytics
-* 📩 Lead notifications and integrations
-* 🌐 Website embedding
-
-**Tech:** React • Next.js • TypeScript • Supabase • AI
-
-🔗 **Live Demo:** `YOUR_PROJECT_URL`
+A selection of projects showcasing my experience across **full-stack development, AI-powered products, frontend engineering, and UI/UX design**.
 
 ---
 
-## 🛒 Audiophile E-Commerce
+## 🤖 HelpLiq — B2B Multi-Tenant AI Customer Support SaaS
 
-A modern e-commerce application focused on creating a smooth and responsive shopping experience.
+My flagship AI project: a multi-tenant customer support SaaS designed to help businesses automate customer conversations, answer questions using business-specific knowledge, and capture potential leads through an embeddable website widget.
 
-The application includes product browsing, shopping cart functionality, state management, and a responsive interface designed for different screen sizes.
+### Highlights
 
-**Highlights:**
+* 🏢 **Multi-tenant architecture** — businesses manage their own knowledge base and settings
+* 🤖 **AI-powered conversations** using business-specific information such as FAQs, pricing, policies, and services
+* 🌐 **Embeddable customer support widget** that can be integrated into business websites
+* 📊 **Conversation and lead analytics** for monitoring customer interactions
+* 🎯 Designed to support businesses with customer engagement and lead generation
 
-* 🛍️ Product catalog
-* 🛒 Shopping cart
-* 📱 Responsive design
-* ⚡ Modern application architecture
-* 🔄 State management
-* 🔐 Backend integration
+**Tech:** React • Next.js • TypeScript • Supabase • AI Integration
+
+🔗 **Live Demo:** https://helplyai.vercel.app/
+
+---
+
+## 🛒 Teyzix Multi-Vendor Service Marketplace
+
+A Fiverr/Upwork-style service marketplace built for the Nigerian market, developed as part of the **Teyzix Core Internship Full-Stack Web Development project (FSWD-1)**.
+
+The platform connects buyers and service providers through a marketplace experience with role-based functionality and media management.
+
+### Highlights
+
+* 👥 **Role-based authentication** for buyers, sellers, and administrators
+* 🛍️ Service marketplace functionality
+* ☁️ **Cloudinary integration** for media and portfolio uploads
+* 🖥️ React + Vite frontend architecture
+* 🔌 Node.js and Express backend
+* 🗄️ MongoDB database integration
+* 🚀 Deployed frontend and backend architecture
+
+**Tech:** React • Vite • Node.js • Express • MongoDB • Cloudinary
+
+🔗 **Live Demo:** https://teyzix-multi-vendor-service-marketp.vercel.app/
+
+---
+
+## 📱 Skileman — Social Jobbing App UI/UX Design
+
+A comprehensive UI/UX design project aimed at connecting skilled professionals with potential clients.
+
+The project explores how thoughtful product design can simplify the process of discovering, evaluating, and connecting with professionals while creating a consistent and intuitive user journey..
+
+### Highlights
+
+* 🧭 Complete product ecosystem covering onboarding, portfolios, milestones, professional profiles, and messaging
+* 🎨 Custom **design system** with consistent typography, components, and visual tokens
+* 🔄 Iterated user flows to address structural UX challenges and improve navigation
+* 📱 Designed mobile-first experiences with a focus on usability
+* 🖱️ Created interactive prototypes for stakeholder review and presentation
+
+**Tech:** Figma • UI/UX Design • Design Systems • Interactive Prototyping
+
+🔗 **Case Study:** https://sanudaniel-portfolio.netlify.app/
+
+---
+
+## ✨ Fluxion — SaaS Landing Page
+
+A premium SaaS landing page built to showcase modern frontend development, visual polish, responsive design, and animation.
+
+### Highlights
+
+* 🌗 Full dark and light mode support
+* 🎞️ Smooth animations powered by Framer Motion
+* 🧩 Twelve professionally designed landing page sections
+* 📱 Responsive experience across different screen sizes
+* 🎨 Modern SaaS-focused visual design
+
+**Tech:** React • Tailwind CSS • Framer Motion
+
+---
+
+# 🗂️ Other Projects
+
+<details>
+<summary><b>Click to expand secondary projects</b></summary>
+
+<br />
+
+### 🛍️ Audiophile E-Commerce
+
+A modern e-commerce application featuring product browsing, shopping cart functionality, and state management.
 
 **Tech:** Next.js • TypeScript • Tailwind CSS • Convex • Zustand
 
-🔗 **Live Demo:** `YOUR_PROJECT_URL`
-
 ---
 
-## 🎬 MoviQs
+### 🎬 MoviQs
 
-A modern streaming application concept built to provide users with an engaging way to discover and explore movies and entertainment content.
-
-**Highlights:**
-
-* 🎥 Movie discovery
-* 🔍 Search functionality
-* 📱 Responsive interface
-* 🎨 Modern streaming UI
-* ⚡ Interactive user experience
+A movie discovery and streaming concept application with search functionality and external API integration.
 
 **Tech:** React • JavaScript • API Integration • Tailwind CSS
 
-🔗 **Live Demo:** `YOUR_PROJECT_URL`
-
 ---
 
-## 🎫 Ticketrax
+### 🎫 Ticketrax
 
-A ticket management application designed to help teams organize and manage support requests more efficiently.
-
-**Highlights:**
-
-* 🎫 Ticket creation and management
-* 📊 Ticket tracking
-* 🔄 Status management
-* 📱 Responsive dashboard
-* 🎨 Clean and intuitive interface
+A ticket management application designed to help teams organize, track, and manage support requests efficiently.
 
 **Tech:** Vue.js • JavaScript • Tailwind CSS
 
-🔗 **Live Demo:** `YOUR_PROJECT_URL`
-
 ---
 
-## 🌦️ Weather Application
+### 🌦️ Weather Application
 
-A responsive weather application that consumes external weather APIs and presents real-time weather information through a clean and intuitive interface.
-
-**Highlights:**
-
-* 🌍 Location-based weather
-* 🌡️ Current weather information
-* 🔌 External API integration
-* 📱 Responsive design
-* ⚡ Dynamic data rendering
+A responsive weather application consuming external APIs to provide users with dynamic weather information.
 
 **Tech:** React • JavaScript • API Integration • Tailwind CSS
 
-🔗 **Live Demo:** `YOUR_PROJECT_URL`
-
 ---
 
-## 📊 API Data Dashboard
+### 📊 API Data Dashboard
 
-A data dashboard that consumes information from multiple external APIs and presents it through an interactive and responsive interface.
-
-**Highlights:**
-
-* 📡 Multiple API integrations
-* 📊 Data visualization
-* 🔄 Dynamic data fetching
-* 📱 Responsive dashboard
-* 🎨 Modern UI
+An interactive dashboard that consumes and presents data from multiple external APIs through a clean and responsive interface.
 
 **Tech:** React • JavaScript • API Integration • Tailwind CSS
 
-🔗 **Live Demo:** `YOUR_PROJECT_URL`
+</details>
 
 ---
 
-# 🧠 Currently Learning
+# 🧠 Currently Learning & Exploring
 
-I'm currently focused on becoming a stronger and more well-rounded software engineer.
+I'm continuously improving my engineering skills and exploring technologies that help me build more scalable and intelligent products.
 
-```text
-Frontend Development  ████████████████████  Advanced
-React & Next.js       ███████████████████░  Advanced
-TypeScript            ████████████████░░░░  Growing
-Backend Development   ██████████████░░░░░░  Growing
-Databases             █████████████░░░░░░░  Growing
-AI Engineering        ████████████░░░░░░░░  Exploring
-Mobile Development    ██████████░░░░░░░░░░  Exploring
-```
+* 🔷 **Advanced TypeScript** — writing more maintainable and type-safe applications
+* 🏗️ **Backend Engineering** — APIs, architecture, authentication, and scalable systems
+* 🤖 **AI Engineering** — building practical AI-powered applications and integrations
+* ⚡ **Advanced React & Next.js** — performance, architecture, and production patterns
+* 🗄️ **Database Design** — improving data modeling and application architecture
+* 🚀 **Full-Stack Product Development** — taking ideas from concept to deployment
 
 ---
 
 # 🎯 2026 Goals
 
-* 🚀 Build and launch more production-ready full-stack applications
-* 🧠 Deepen my knowledge of TypeScript and backend engineering
-* 🤖 Build practical AI-powered software products
-* 📱 Explore modern mobile application development
-* 🌍 Contribute to open-source projects
-* 💼 Join a strong engineering team or work with innovative companies
+* 💼 Join a strong engineering team as a **Software Engineer or Frontend Developer**
+* 🌍 Secure opportunities with innovative companies, locally or remotely
+* 🚀 Ship more production-ready **full-stack and AI-powered products**
+* 🧠 Deepen my expertise in **TypeScript and backend engineering**
+* 🤖 Build and launch practical AI products that solve real problems
+* 🌍 Contribute to meaningful open-source projects
 * 🤝 Collaborate with developers, designers, founders, and startups
-* 📚 Continue learning and growing as a software engineer
+* 👨‍🏫 Continue helping aspiring developers grow through teaching and mentorship
 
 ---
 
 # 🤝 Let's Build Something Together
 
-I'm interested in working with:
+I'm open to connecting and collaborating with:
 
-* 💼 Companies looking for Software Engineers
+* 💼 Companies looking for **Software Engineers or Frontend Developers**
 * 🚀 Startups building innovative products
-* 💻 Businesses that need custom web applications
-* 🤝 Developers interested in collaboration
-* 🎨 Designers who need their ideas brought to life
+* 💻 Businesses that need modern web applications
+* 🎨 Designers looking for engineering collaboration
 * 🧠 Founders with interesting product ideas
+* 🧑‍🏫 Organizations looking for frontend development instructors or mentors
 
 Whether you're looking to **hire me, collaborate on a project, or simply connect**, feel free to reach out.
 
@@ -243,19 +243,19 @@ Whether you're looking to **hire me, collaborate on a project, or simply connect
 
 <p align="left">
 
-<a href="YOUR_GITHUB_URL">
+<a href="https://github.com/DsDigitalz">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://linkedin.com/in/dsdigitalz">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<a href="YOUR_PORTFOLIO_URL">
+<a href="https://sanudaniel-portfolio.netlify.app">
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
-<a href="mailto:YOUR_EMAIL@example.com">
+<a href="mailto:sanudaniel46@gmail.com">
 <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
@@ -267,9 +267,9 @@ Whether you're looking to **hire me, collaborate on a project, or simply connect
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=transparent&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=DsDigitalz&show_icons=true&theme=transparent&hide_border=true" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=transparent&hide_border=true" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=DsDigitalz&theme=transparent&hide_border=true" />
 
 </p>
 
@@ -279,14 +279,18 @@ Whether you're looking to **hire me, collaborate on a project, or simply connect
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=transparent&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DsDigitalz&layout=compact&theme=transparent&hide_border=true" />
 
 </p>
 
 ---
 
 <p align="center">
-  <b>Thanks for visiting my profile! 👋</b>
-  <br />
-  <i>Building products. Solving problems. Learning every day. 🚀</i>
+
+<b>Thanks for visiting my profile! 👋</b>
+
+<br />
+
+<i>Building products. Solving problems. Learning every day. 🚀</i>
+
 </p>
